@@ -4,6 +4,11 @@ New content + updates to existing content.
 
 ---
 
+## Week of Novemeber 22, 2026
+
+* Add "randomThoughts" section
+* Write random thoughts for 11-28-2026
+
 ## Week of May 31, 2026
 
 * Add "CriticalEssays" section

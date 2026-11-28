@@ -9,6 +9,7 @@ Perhaps my manuscript will, too.
 
 The following sections contain select content for public consumption:
 
+* ]randomThoughts](/site/randomThoughts/)
 * [writingClasses](/site/writingClasses/)
 * [fiction](/site/fiction/)
 * [creativeNonFiction](/site/creativeNonFiction)
