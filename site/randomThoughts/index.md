@@ -13,4 +13,5 @@ Polish does not matter.
 
 ## Novemeber 2026
 
-* [11-28-2026](/site/randomThoughts/)
+* [11-28-2026](/site/randomThoughts/random-thoughts-11-28-2026.md)
+* [11-30-2026](/site/randomThoughts/random-thoughts-11-30-2026.md)
