@@ -15,3 +15,4 @@ Polish does not matter.
 
 * [11-28-2026](random-thoughts-11-28-2026.md)
 * [11-30-2026](random-thoughts-11-30-2026.md)
+* [12-20-2026](random-thoughts-12-20-2026.md)
