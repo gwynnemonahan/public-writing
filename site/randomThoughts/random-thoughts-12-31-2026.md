@@ -1,0 +1,16 @@
+---
+layout: default
+---
+
+<div class="story-info">
+ Random Thoughts<br>
+ December 31, 2026
+</div>
+
+The last day of 2026. I'm up in my writing room, installing some floating book shelves, and discovering i don't have enough floating bookshelves for the books i own, and the floating bookshelves may not be the most sturdy for the number of hard cover books i own. I'm not entirely sure what made me think i had enough books for 5 floating book shelves. Or rather, that i would have too many books for 5 floating book shelves. Apparently i need a library. I need to build myself a library. Or at least get a sturdy book case that can house my books. 
+
+I'm a reader. What can i say. It started young. I come from a family of readers. It started young. My dad was a medical doctor, and sometimes he'd get called into the ER while we were out, say for father-daughter night. There wasn't always time to drop me off at home first, so I often would just go with and sit in the nurses station and read until he was done with whatever he had been called in for. It became a habit. I never left home without a book. To this day, i still don't leave home without a book, though with the advances in digital technology I can also read from my phone. Or on my phone? Anyway, so yeah, i have a lot of books. A variety of books. Business books. Militray books. Books about music. Investment books. Fiction. Memoir. Historical fiction. History. Science fiction. Fantasy. Biography. I'd forgotten about some of these books. And some of them I remember well. Some of them have been reacquired over time as i often donate most of my books when i move. When i left San Francisco, i donated all but 10 books. That was the maximum number of books i could keep going nomad, and the rest i donated. i've slowly reacquired some, like "Buzz," about a mother who learns about her son's ADHD as well as her own, through what starts as an article for a publication, and turns into something else. 
+
+Guess i don't have a particular genre. I seem to read across genres. Music. History. Music gets into genres itself it seems. Jazz. Rock. Music theory. Crossovers too, like musical biographies, or autobiographies from musicians. Have a lot of Neil Peart. "Roadshow" and "Ghost Rider: Travels on the Healing Road" are my favorites of his. 
+
+I wonder what happened to my copy of "Conspiracy of Fools." It used to sit next to "Disney War," but now i seem to only have "Disney War." Wonder if "Conspiracy of Fools" got donated at some point. Good read. May need to reacquire that one. Sometimes i'm amazed at both the breath and depth of my reading. I'm just curious. Always curious. Books often satsify that curiosity. Though now i guess technology does, too. Learning new things. Finding new perspectives. Always curious. Wonder what other books i'll find when i unbox the other boxes that have been sitting since i last moved. i think some i never opened from the move before that. it's kind of like a surprise i guess. i know there are books in it; i just don't know what books. i brought most of my books from Utah. I was moving houses, and really, with the little i had, the books helped make it possible to have a moving company that specializes in small moves, move what little i owned. Times up.

@@ -21,3 +21,4 @@ Polish does not matter.
 * [12-20-2026](random-thoughts-12-20-2026.md)
 * [12-21-2026](random-thoughts-12-21-2026.md)
 * [12-30-2026](random-thoughts-12-30-2026.md)
+* [12-31-2026](random-thoughts-12-31-2026.md)
