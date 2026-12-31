@@ -3,6 +3,22 @@
 New content + updates to existing content.
 
 ---
+## Week of December 27, 2026
+
+* Add "randomThoughts" for:
+  * 12-30-2026
+  * 12-31-2026
+
+## Week of December 20, 2026
+
+* Add "randomThoughts" for:
+  * 12-20-2026
+  * 12-21-2026
+
+## Week of November 29, 2026
+
+* Add "randomThoughts" for:
+  * 11-30-2026
 
 ## Week of Novemeber 22, 2026
 
