@@ -8,6 +8,7 @@ New content + updates to existing content.
 * Add "randomThoughts" for:
   * 12-30-2026
   * 12-31-2026
+  * 01-01-2027
 
 ## Week of December 20, 2026
 
